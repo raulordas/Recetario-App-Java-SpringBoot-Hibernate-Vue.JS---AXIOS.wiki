@@ -7,5 +7,9 @@
 * Modificar las recetas
 * Eliminar las recetas
 
+## VISTA CONSULTA
 ![](https://user-images.githubusercontent.com/35290259/42910157-baeb2a10-8ae6-11e8-9d96-922c6466e96e.PNG)
 ![](https://user-images.githubusercontent.com/35290259/42910158-bb0595da-8ae6-11e8-967e-9626d40809c5.PNG)
+
+## VISTA ELIMINAR
+![](https://user-images.githubusercontent.com/35290259/42910159-bb229626-8ae6-11e8-8b15-51d1abd236ff.PNG)
