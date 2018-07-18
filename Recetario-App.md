@@ -6,6 +6,7 @@
 * Consultar las recetas y filtrar por nombre de manera reactiva
 * Modificar las recetas
 * Eliminar las recetas
+### 
 ![](https://user-images.githubusercontent.com/35290259/42910162-bb80ac5c-8ae6-11e8-916b-10f7bac389fa.PNG)
 
 ## VISTA CONSULTA
