@@ -7,4 +7,4 @@
 * Modificar las recetas
 * Eliminar las recetas
 
-
+![](https://user-images.githubusercontent.com/35290259/42910157-baeb2a10-8ae6-11e8-9d96-922c6466e96e.PNG)
